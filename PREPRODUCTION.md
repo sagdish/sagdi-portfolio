@@ -316,9 +316,10 @@ Suggested (move up, keep or drop):
 - [ ] Product screenshots on product pages (strip is built, no photos yet); Pomodoro Focus Dock
       info and images from you
 - [ ] Your sign-off on the three drawn product logos; the open subscribe box style picks
-- [ ] Unused leftovers found 2026-12-06: `tw-animate-css` (devDependency, nothing imports it) and
-      `components.json` (shadcn CLI config, no shadcn components in `src/`). Removing them changes
-      the package lock: full scratch check first **(you)**
+- [x] Unused leftovers found 2026-12-06: `tw-animate-css` (devDependency, nothing imports it) and
+      `components.json` (shadcn CLI config, no shadcn components in `src/`). Removed the same day
+      on Sagdi's yes; the lock lost only that package. Scratch builds before and after: same CSS
+      files byte for byte, same pages; typecheck and lint pass
 
 ---
 
