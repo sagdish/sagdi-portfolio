@@ -1,5 +1,5 @@
 /* ─────────────────────────────────────────────────────────────────────────────
-   sagdi.com — design layer. Started as the prototype's CSS (PRODUCTS/sagdi-com-
+   sagdi.com — design layer. Started as the prototype's CSS (the OS's BUILDER/sagdi-com-
    rewamp/prototype.html); now the source of truth, with the rules in CLAUDE.md.
    Reads tokens from globals.css only. Shared React components apply these
    classes, so there is zero page-to-page copy-paste.

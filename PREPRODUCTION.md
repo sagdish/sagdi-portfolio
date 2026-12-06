@@ -1,6 +1,6 @@
 # sagdi.com pre-production checklist
 
-Last updated: 2026-11-09. Live since 2026-11-05: `main` is the new site (it was `rewamp2026`); the
+Last updated: 2026-12-06. Live since 2026-11-05: `main` is the new site (it was `rewamp2026`); the
 old site is in branch `pre-nov-2026-version`.
 
 Legend: `[x]` checked and passing · `[ ]` open · **(you)** needs Sagdi · **(preview)** needs a Vercel
@@ -224,6 +224,9 @@ pages in en, ru, uz). Decide for each below: blocker or Later **(you)**
    - Keep the go-live deployment as the latest production deployment until Sagdi confirms the
      site: on Hobby, Instant Rollback only goes back one deployment, so another push to `main`
      would make the old site unreachable by rollback
+   - No longer applies: `main` was pushed again after go-live, and Vercel lists 3 more production
+     deployments (2026-11-06 twice, 2026-11-09; `vercel ls sagdi-site --prod`, read 2026-12-06).
+     Rollback now reaches the previous new-site deployment, not the old site
 5. Right after: sagdi.com loads; old URLs redirect; `sitemap.xml` and `robots.txt` load; Web
    Analytics and Speed Insights show data; Telegram and LinkedIn previews; Google Search Console:
    submit the sitemap and check the en/ru/uz pairs. Optional: to hide the old contact page
@@ -244,6 +247,8 @@ pages in en, ru, uz). Decide for each below: blocker or Later **(you)**
    previous production deployment only. After a rollback, pushes to `main` don't go live until
    you press "Undo Rollback". The old code stays in `pre-nov-2026-version`; the exact old live
    state is commit `1274864`.
+   - Since the deploys after go-live (step 4), rollback goes back to the previous new-site
+     deployment. The old site comes back only by deploying `pre-nov-2026-version` again
 
 ---
 
@@ -311,6 +316,9 @@ Suggested (move up, keep or drop):
 - [ ] Product screenshots on product pages (strip is built, no photos yet); Pomodoro Focus Dock
       info and images from you
 - [ ] Your sign-off on the three drawn product logos; the open subscribe box style picks
+- [ ] Unused leftovers found 2026-12-06: `tw-animate-css` (devDependency, nothing imports it) and
+      `components.json` (shadcn CLI config, no shadcn components in `src/`). Removing them changes
+      the package lock: full scratch check first **(you)**
 
 ---
 

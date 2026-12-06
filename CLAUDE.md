@@ -38,7 +38,7 @@ Next.js 15 App Router, React 19, Tailwind v4, next-intl (en unprefixed, `/ru`, `
 
 - Unfinished copy is marked with the `.sample` chip: `placeholder: true` on a product shows it.
   Remove the marker only when Sagdi gives the real words.
-- Product facts come from the OS `PRODUCTS/*/overview.md`, one piece at a time, with his approval.
+- Product facts come from the OS (`OS-1.1`) `BUILDER/*/overview.md`, one piece at a time, with his approval.
   Old-site copy is reused only sentence by sentence, with his approval.
 - A screenshot or text he shows is the spec: put it in the target file directly. Never search the repo
   for where it came from.

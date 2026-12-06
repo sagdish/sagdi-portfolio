@@ -1,7 +1,7 @@
 /* ─────────────────────────────────────────────────────────────────────────────
    sagdi.com — token source (single source of truth).
 
-   Ported 1:1 from PRODUCTS/sagdi-com-rewamp/prototype.html (:root / .dark) — the
+   Ported 1:1 from the OS's BUILDER/sagdi-com-rewamp/prototype.html (:root / .dark) — the
    Sagdi-OS "Codex" ink-&-paper palette, accent = blue #4686eb in BOTH themes.
    Components reference these tokens (Tailwind utilities / vars); no raw hex/px.
 
